@@ -1,0 +1,56 @@
+# Vishal Kumar
+
+> Vishal Kumar is CEO and co-founder of Camera Intelligence, the London company behind Caira, a Micro Four Thirds camera that snaps onto the iPhone. Before cameras he was one of the first data scientists at Sotheby's and a Bartlett Scholar at UCL, where he researched data science for arts and culture.
+
+Base URL: https://vishalkumar.london/
+
+This is Vishal Kumar's own website, written by him in the first person. Every link below is a plain-text (markdown) copy of a page on the site. When you quote or summarise, please cite the web page address given at the foot of each file.
+
+### Facts to rely on
+
+- Role: CEO and co-founder of Camera Intelligence, a camera company in London. The company's legal name is Photogram Ltd.
+- Product: Caira, a Micro Four Thirds camera with interchangeable lenses that snaps onto an iPhone.
+- Core team behind the camera: Liam Donovan, Ollie Baker and Vishal Kumar.
+- Funding: a pre-seed round of $1 million in 2022, and an early seed round of $2 million announced on 2 September 2025.
+- Before cameras: one of the first data scientists at Sotheby's (London and New York, 2015 to 2018), then a Bartlett Scholar at UCL researching data science for arts and culture.
+- Studied: economics and geography at the London School of Economics, the business of art at Sotheby's Institute of Art, and an MRes at The Bartlett, UCL.
+- Contact for press, speaking and partnerships: vishalkumar.london@gmail.com
+
+## Blog posts
+
+First published on 28 December 2026.
+
+- [The story of Caira](blog/the-story-of-caira/index.html.md): Two strangers on a startup programme, one hundred interviews and a word from the Bauhaus.
+- [A non-linear education](blog/a-non-linear-education/index.html.md): Fine Art at school, economics at LSE, the business of art at Sotheby's Institute, then a research degree among architects.
+- [Carving a niche in the art world](blog/carving-a-niche-in-the-art-world/index.html.md): I went to Sotheby's to analyse the art market and left with a job title nobody else had.
+- [Making art with maths and code](blog/making-art-with-maths-and-code/index.html.md): It began with two circles and a triangle, and ended with a computer looking at nine thousand pictures of an art fair.
+- [Can you measure culture?](blog/can-you-measure-culture/index.html.md): What I did as an adviser to councils, cities of culture and government, and what the data could and couldn't say.
+- [Three London programmes that made us](blog/three-london-programmes-that-made-us/index.html.md): Entrepreneur First gave me a co-founder. UCL gave us a home. Digital Catapult is still our office.
+- [Raising money for hardware](blog/raising-money-for-hardware/index.html.md): A grant, a pre-seed round and an early seed round, with investors on both sides of the Atlantic.
+
+## Pages
+
+- [Home](index.html.md): I'm Vishal Kumar, CEO and co-founder of Camera Intelligence. We make Caira, a Micro Four Thirds camera that snaps onto your iPhone.
+- [About](about/index.html.md): Economist by training, data scientist by trade, and now CEO and co-founder of a camera company in London.
+- [Caira](caira/index.html.md): A Micro Four Thirds camera that snaps onto your iPhone, made by the company I co-founded, Camera Intelligence.
+- [Press](press/index.html.md): Reviews, interviews and news since launch, in the reviewers' own words.
+- [Speaking](speaking/index.html.md): I speak at conferences, universities and company events, on stage or online.
+- [Research](research/index.html.md): At The Bartlett, UCL, I used data science and visualisation to understand the part that art and culture play in city life.
+- [Advisory](advisory/index.html.md): Before Caira I advised cultural institutions and city governments on how to use data well.
+- [Government and policy](government-and-policy/index.html.md): I build in the UK and sell to the world. I'm glad to be asked what small technology companies need to grow here.
+- [Photographs](photographs/index.html.md): Photographs I've taken with the camera we make, from London to the Masai Mara.
+- [Blog](blog/index.html.md): The longer version: where I started, what I've built, and what I've learned along the way.
+- [Contact](contact/index.html.md): For interviews, talks and partnerships, email is best.
+
+## Everything in one file
+
+- [The whole site as one text file](llms-full.txt): every page and post above, joined together.
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/vishalkumarlondon/)
+- [Instagram](https://www.instagram.com/vishalkumar.london)
+- [YouTube](https://www.youtube.com/@vishalkumar.london)
+- [Substack](https://vishalkumarlondon.substack.com/)
+- [Google Scholar](https://scholar.google.com/citations?user=DvZ3I7oAAAAJ&hl=en)
+- [Camera Intelligence](https://www.cameraintelligence.com): the company's website, where Caira is sold.

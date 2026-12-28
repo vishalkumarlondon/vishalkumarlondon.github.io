@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
+<title>Vishal Kumar's blog</title>
+<subtitle>The longer version: where I started, what I&#x27;ve built, and what I&#x27;ve learned along the way.</subtitle>
+<link href="https://vishalkumar.london/feed.xml" rel="self"/>
+<link href="https://vishalkumar.london/blog/"/>
+<id>https://vishalkumar.london/blog/</id>
+<updated>2026-12-28T12:00:00Z</updated>
+<author><name>Vishal Kumar</name><uri>https://vishalkumar.london/about/</uri></author>
+<entry>
+<title>The story of Caira</title>
+<link href="https://vishalkumar.london/blog/the-story-of-caira/"/>
+<id>https://vishalkumar.london/blog/the-story-of-caira/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="Building Caira"/>
+<summary>Two strangers on a startup programme, one hundred interviews and a word from the Bauhaus.</summary>
+</entry>
+<entry>
+<title>A non-linear education</title>
+<link href="https://vishalkumar.london/blog/a-non-linear-education/"/>
+<id>https://vishalkumar.london/blog/a-non-linear-education/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="My path"/>
+<summary>Fine Art at school, economics at LSE, the business of art at Sotheby&#x27;s Institute, then a research degree among architects.</summary>
+</entry>
+<entry>
+<title>Carving a niche in the art world</title>
+<link href="https://vishalkumar.london/blog/carving-a-niche-in-the-art-world/"/>
+<id>https://vishalkumar.london/blog/carving-a-niche-in-the-art-world/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="My path"/>
+<summary>I went to Sotheby&#x27;s to analyse the art market and left with a job title nobody else had.</summary>
+</entry>
+<entry>
+<title>Making art with maths and code</title>
+<link href="https://vishalkumar.london/blog/making-art-with-maths-and-code/"/>
+<id>https://vishalkumar.london/blog/making-art-with-maths-and-code/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="Data and art"/>
+<summary>It began with two circles and a triangle, and ended with a computer looking at nine thousand pictures of an art fair.</summary>
+</entry>
+<entry>
+<title>Can you measure culture?</title>
+<link href="https://vishalkumar.london/blog/can-you-measure-culture/"/>
+<id>https://vishalkumar.london/blog/can-you-measure-culture/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="Data and art"/>
+<summary>What I did as an adviser to councils, cities of culture and government, and what the data could and couldn&#x27;t say.</summary>
+</entry>
+<entry>
+<title>Three London programmes that made us</title>
+<link href="https://vishalkumar.london/blog/three-london-programmes-that-made-us/"/>
+<id>https://vishalkumar.london/blog/three-london-programmes-that-made-us/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="Building Caira"/>
+<summary>Entrepreneur First gave me a co-founder. UCL gave us a home. Digital Catapult is still our office.</summary>
+</entry>
+<entry>
+<title>Raising money for hardware</title>
+<link href="https://vishalkumar.london/blog/raising-money-for-hardware/"/>
+<id>https://vishalkumar.london/blog/raising-money-for-hardware/</id>
+<published>2026-12-28T12:00:00Z</published>
+<updated>2026-12-28T12:00:00Z</updated>
+<category term="Building Caira"/>
+<summary>A grant, a pre-seed round and an early seed round, with investors on both sides of the Atlantic.</summary>
+</entry>
+</feed>

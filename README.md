@@ -1,26 +1,5 @@
-# vishalkumarlondon.github.io
+# vishalkumar.london
 
-### My github.io page
+Vishal Kumar's personal website, served by GitHub Pages at https://vishalkumar.london/.
 
-This webpage is the best.
-
-This webpage shows my work for three topic areas:
-
-1. [creative coding](https://vishalkumarlondon.github.io/creative-coding/)
-
-2. data visualization
-
-3. data science
-
-### [creative coding](https://vishalkumarlondon.github.io/creative-coding/)
-
-Explaination
-
-### data visualiztion
-
-Explaination
-
-### data science
-
-Explaination
-
+The pages here are built files. Each page has a plain-text copy beside it (`index.html.md`), and `llms.txt` lists them for AI tools.
