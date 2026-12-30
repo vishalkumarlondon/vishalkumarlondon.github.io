@@ -50,3 +50,13 @@
     vw.addEventListener('close', () => done());
   }
 }
+/* Visitor numbers, through Google Analytics. Nothing is used for adverts. */
+{
+  const ID = 'G-HB9HS0N2FJ';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  gtag('js', new Date());
+  gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID; document.head.append(s);
+}
